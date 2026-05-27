@@ -143,7 +143,7 @@ src/
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/infispark-erp.git
+git clone https://github.com/mohd-hassan17/InvenFlow.git
 cd infispark-erp
 npm install
 ```
@@ -155,7 +155,6 @@ Create `.env.local`:
 ```env
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
-SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
 ```
 
 ### 3. Database Setup
