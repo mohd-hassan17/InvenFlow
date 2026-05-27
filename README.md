@@ -1,7 +1,6 @@
 # ⚡ InfiSpark ERP — Secure Inventory & Workspace Resource Manager
 
 > Enterprise-grade mini-ERP built with Next.js 16, TypeScript, Supabase, and Tailwind CSS.  
-> Internship Assignment — Application ID: ISP-2026-5641
 
 ---
 
